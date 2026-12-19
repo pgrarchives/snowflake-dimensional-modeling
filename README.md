@@ -1,3 +1,23 @@
+# Snowflake Retail Dimensional Modeling
+
+A data warehouse demonstration using the Instacart market-basket dataset to build an analytical star schema in Snowflake.
+
+## Data flow and model
+
+S3 CSV files → Snowflake external stage → staging tables → dimensions and fact table → analytical SQL.
+
+**Fact grain:** one row per order and product. Dimensions cover users, products, aisles, departments and orders. Analytics include product demand, reorder patterns and order activity.
+
+## Reproduce the project
+
+Obtain the dataset from the source linked below, create a Snowflake warehouse/database/schema, configure a storage integration and execute the SQL sections in order. Replace placeholder stage names and ensure file format names match.
+
+## Validation
+
+Check dimension key uniqueness (especially users), fact key uniqueness, missing foreign keys and null identifiers. The example schema is educational; Snowflake standard table key constraints may not enforce uniqueness automatically. Validate the scripts against your environment before production use. Never commit credentials.
+
+## Original SQL walkthrough
+
 
 # Snowflake Dimensional Modeling Project
 
